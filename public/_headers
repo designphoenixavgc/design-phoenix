@@ -1,0 +1,8 @@
+# Cloudflare: long-lived caching for fingerprinted build assets and the hero videos
+/assets/*
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
+
+/videos/*
+  ! Cache-Control
+  Cache-Control: public, max-age=604800
